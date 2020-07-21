@@ -1,5 +1,3 @@
-# PlanificacionesSemanales
-Este repositorio está dedicado a la planificación semanal. Vamos a realizar la presentación.
 ## Planificación semana 12: 29 de junio al 5 de julio 2020
 ![](https://github.com/Practicum42-MP-20201/actividad6-planificacionessemanales-lfalvarez2/blob/master/Semana%2012.png)
 ![](https://github.com/Practicum42-MP-20201/actividad6-planificacionessemanales-lfalvarez2/blob/master/Semana%2012_2.png)
